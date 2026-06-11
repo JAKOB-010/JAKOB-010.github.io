@@ -26,9 +26,9 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="py-16 px-4">
+    <footer className="py-12 md:py-16 px-4">
       <div className="max-w-7xl mx-auto">
-        <div className="flex justify-center items-center gap-12">
+        <div className="flex justify-center items-center gap-6 md:gap-12">
           {socialLinks.map((link) => (
             <motion.a
               key={link.name}
@@ -39,8 +39,8 @@ export default function Footer() {
               whileTap={{ scale: 0.95 }}
               className="relative group"
             >
-              <div className="w-12 h-12 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center group-hover:border-accent transition-colors">
-                <link.icon className="w-6 h-6 text-muted group-hover:text-accent transition-colors" />
+              <div className="w-14 h-14 md:w-12 md:h-12 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center group-hover:border-accent transition-colors">
+                <link.icon className="w-6 h-6 md:w-6 md:h-6 text-muted group-hover:text-accent transition-colors" />
               </div>
               
               {/* Hover Glow */}

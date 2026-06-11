@@ -34,14 +34,14 @@ export default function Hero() {
     <motion.div
       ref={ref}
       style={{ y, opacity, scale }}
-      className="flex flex-col items-center justify-center text-center px-4 pb-32 max-w-4xl mx-auto pt-20"
+      className="flex flex-col items-center justify-center text-center px-4 md:px-6 pb-24 md:pb-32 max-w-4xl mx-auto pt-16 md:pt-20"
     >
       {/* Greeting */}
       <motion.h1
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.2 }}
-        className="text-6xl md:text-8xl font-bold mb-4 tracking-tight"
+        className="text-4xl md:text-8xl font-bold mb-4 tracking-tight"
       >
         Hi i am Jakob
       </motion.h1>
@@ -51,7 +51,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8, delay: 0.4 }}
-        className="text-2xl md:text-3xl font-sans mb-8 relative"
+        className="text-lg md:text-3xl font-sans mb-6 md:mb-8 relative"
       >
         <span className="relative">
           Software Engineer

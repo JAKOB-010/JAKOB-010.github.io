@@ -32,7 +32,7 @@ export default function Home() {
   const backgroundY = useTransform(scrollY, [0, 1000], [0, -50]);
 
   return (
-    <main ref={containerRef} className="relative min-h-screen overflow-hidden">
+    <main ref={containerRef} className="relative min-h-screen overflow-x-hidden">
       {/* Massive Blurred JKB Wolf Background - Static, no mouse tracking */}
       <motion.div
         style={{

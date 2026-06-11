@@ -69,7 +69,7 @@ function Hero() {
             opacity,
             scale
         },
-        className: "flex flex-col items-center justify-center text-center px-4 pb-32 max-w-4xl mx-auto pt-20",
+        className: "flex flex-col items-center justify-center text-center px-4 md:px-6 pb-24 md:pb-32 max-w-4xl mx-auto pt-16 md:pt-20",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].h1, {
                 initial: {
@@ -84,7 +84,7 @@ function Hero() {
                     duration: 0.8,
                     delay: 0.2
                 },
-                className: "text-6xl md:text-8xl font-bold mb-4 tracking-tight",
+                className: "text-4xl md:text-8xl font-bold mb-4 tracking-tight",
                 children: "Hi i am Jakob"
             }, void 0, false, {
                 fileName: "[project]/components/Hero.tsx",
@@ -104,7 +104,7 @@ function Hero() {
                     duration: 0.8,
                     delay: 0.4
                 },
-                className: "text-2xl md:text-3xl font-sans mb-8 relative",
+                className: "text-lg md:text-3xl font-sans mb-6 md:mb-8 relative",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                     className: "relative",
                     children: [
@@ -477,14 +477,14 @@ function Education() {
             },
             className: "w-full max-w-2xl mx-auto",
             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-2xl p-6 hover:border-zinc-700 transition-colors",
+                className: "bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-2xl p-4 md:p-6 hover:border-zinc-700 transition-colors",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex items-start gap-4",
+                    className: "flex items-start gap-3 md:gap-4",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "w-12 h-12 rounded-xl bg-zinc-800 flex items-center justify-center flex-shrink-0",
+                            className: "w-10 h-10 md:w-12 md:h-12 rounded-xl bg-zinc-800 flex items-center justify-center flex-shrink-0",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$graduation$2d$cap$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__GraduationCap$3e$__["GraduationCap"], {
-                                className: "w-6 h-6 text-accent"
+                                className: "w-5 h-5 md:w-6 md:h-6 text-accent"
                             }, void 0, false, {
                                 fileName: "[project]/components/Education.tsx",
                                 lineNumber: 19,
@@ -499,7 +499,7 @@ function Education() {
                             className: "flex-1",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    className: "text-xl font-bold text-foreground mb-2",
+                                    className: "text-lg md:text-xl font-bold text-foreground mb-2",
                                     children: "Bachelor of Technology in Information Technology"
                                 }, void 0, false, {
                                     fileName: "[project]/components/Education.tsx",
@@ -507,7 +507,7 @@ function Education() {
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "text-muted mb-3",
+                                    className: "text-sm md:text-base text-muted mb-2 md:mb-3",
                                     children: "Viswajyothi College of Engineering and Technology"
                                 }, void 0, false, {
                                     fileName: "[project]/components/Education.tsx",
@@ -515,10 +515,10 @@ function Education() {
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "flex items-center gap-2 text-sm text-muted",
+                                    className: "flex items-center gap-2 text-xs md:text-sm text-muted",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$calendar$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Calendar$3e$__["Calendar"], {
-                                            className: "w-4 h-4"
+                                            className: "w-3 h-3 md:w-4 md:h-4"
                                         }, void 0, false, {
                                             fileName: "[project]/components/Education.tsx",
                                             lineNumber: 32,
@@ -696,12 +696,12 @@ function SkillCard({ skill, index }) {
             boxShadow: `0 0 20px ${skill.color}40`,
             borderColor: skill.color
         },
-        className: "relative group bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center justify-center gap-3 transition-all duration-300",
+        className: "relative group bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center gap-2 md:gap-3 transition-all duration-300",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "w-12 h-12 rounded-xl flex items-center justify-center bg-zinc-800",
+                className: "w-10 h-10 md:w-12 md:h-12 rounded-xl flex items-center justify-center bg-zinc-800",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(Icon, {
-                    className: "w-6 h-6",
+                    className: "w-5 h-5 md:w-6 md:h-6",
                     style: {
                         color: skill.color
                     }
@@ -716,7 +716,7 @@ function SkillCard({ skill, index }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                className: "text-sm font-medium text-muted group-hover:text-foreground transition-colors",
+                className: "text-xs md:text-sm font-medium text-muted group-hover:text-foreground transition-colors",
                 children: skill.name
             }, void 0, false, {
                 fileName: "[project]/components/Skills.tsx",
@@ -1020,7 +1020,7 @@ function Projects() {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                className: "text-2xl font-bold mb-3 group-hover:text-accent transition-colors",
+                                className: "text-xl md:text-2xl font-bold mb-2 md:mb-3 group-hover:text-accent transition-colors",
                                 children: project.name
                             }, void 0, false, {
                                 fileName: "[project]/components/Projects.tsx",
@@ -1028,7 +1028,7 @@ function Projects() {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "text-muted mb-4",
+                                className: "text-sm md:text-base text-muted mb-3 md:mb-4",
                                 children: project.description
                             }, void 0, false, {
                                 fileName: "[project]/components/Projects.tsx",
@@ -1036,9 +1036,9 @@ function Projects() {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex flex-wrap gap-2 mb-4",
+                                className: "flex flex-wrap gap-2 mb-3 md:mb-4",
                                 children: project.techStack.map((tech)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                        className: "px-3 py-1 text-xs font-mono bg-zinc-800 rounded-full text-muted group-hover:bg-accent/20 group-hover:text-accent transition-colors",
+                                        className: "px-2 py-1 md:px-3 md:py-1 text-xs font-mono bg-zinc-800 rounded-full text-muted group-hover:bg-accent/20 group-hover:text-accent transition-colors",
                                         children: tech
                                     }, tech, false, {
                                         fileName: "[project]/components/Projects.tsx",
@@ -1051,13 +1051,13 @@ function Projects() {
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "flex gap-3",
+                                className: "flex flex-wrap gap-2 md:gap-3",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                         href: project.github,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
-                                        className: "inline-flex items-center gap-2 text-accent hover:text-accent/80 transition-colors text-sm font-medium",
+                                        className: "inline-flex items-center gap-2 px-3 py-2 text-accent hover:text-accent/80 transition-colors text-sm font-medium",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                 className: "w-4 h-4",
@@ -1086,7 +1086,7 @@ function Projects() {
                                         href: project.liveSite,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
-                                        className: "inline-flex items-center gap-2 text-accent hover:text-accent/80 transition-colors text-sm font-medium",
+                                        className: "inline-flex items-center gap-2 px-3 py-2 text-accent hover:text-accent/80 transition-colors text-sm font-medium",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("svg", {
                                                 className: "w-4 h-4",
@@ -1194,12 +1194,12 @@ function Footer() {
         }
     ];
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("footer", {
-        className: "py-16 px-4",
+        className: "py-12 md:py-16 px-4",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "max-w-7xl mx-auto",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex justify-center items-center gap-12",
+                    className: "flex justify-center items-center gap-6 md:gap-12",
                     children: socialLinks.map((link)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].a, {
                             href: link.href,
                             target: link.external ? "_blank" : undefined,
@@ -1214,9 +1214,9 @@ function Footer() {
                             className: "relative group",
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "w-12 h-12 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center group-hover:border-accent transition-colors",
+                                    className: "w-14 h-14 md:w-12 md:h-12 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center group-hover:border-accent transition-colors",
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(link.icon, {
-                                        className: "w-6 h-6 text-muted group-hover:text-accent transition-colors"
+                                        className: "w-6 h-6 md:w-6 md:h-6 text-muted group-hover:text-accent transition-colors"
                                     }, void 0, false, {
                                         fileName: "[project]/components/Footer.tsx",
                                         lineNumber: 43,
@@ -1359,7 +1359,7 @@ function Home() {
     ]);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("main", {
         ref: containerRef,
-        className: "relative min-h-screen overflow-hidden",
+        className: "relative min-h-screen overflow-x-hidden",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$render$2f$components$2f$motion$2f$proxy$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motion"].div, {
                 style: {

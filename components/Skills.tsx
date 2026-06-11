@@ -58,15 +58,15 @@ function SkillCard({ skill, index }: { skill: typeof skills[0]; index: number })
         boxShadow: `0 0 20px ${skill.color}40`,
         borderColor: skill.color,
       }}
-      className="relative group bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-2xl p-6 flex flex-col items-center justify-center gap-3 transition-all duration-300"
+      className="relative group bg-gradient-to-br from-zinc-900 to-zinc-950 border border-zinc-800 rounded-2xl p-4 md:p-6 flex flex-col items-center justify-center gap-2 md:gap-3 transition-all duration-300"
     >
-      <div className="w-12 h-12 rounded-xl flex items-center justify-center bg-zinc-800">
+      <div className="w-10 h-10 md:w-12 md:h-12 rounded-xl flex items-center justify-center bg-zinc-800">
         <Icon 
-          className="w-6 h-6"
+          className="w-5 h-5 md:w-6 md:h-6"
           style={{ color: skill.color }}
         />
       </div>
-      <span className="text-sm font-medium text-muted group-hover:text-foreground transition-colors">
+      <span className="text-xs md:text-sm font-medium text-muted group-hover:text-foreground transition-colors">
         {skill.name}
       </span>
     </motion.div>
