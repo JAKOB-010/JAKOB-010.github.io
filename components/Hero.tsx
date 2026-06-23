@@ -34,7 +34,7 @@ export default function Hero() {
     <motion.div
       ref={ref}
       style={{ y, opacity, scale }}
-      className="flex flex-col items-center justify-center text-center px-4 md:px-6 pb-24 md:pb-32 max-w-4xl mx-auto pt-16 md:pt-20"
+      className="flex flex-col items-center justify-center text-center px-4 md:px-6 pb-24 md:pb-32 max-w-4xl mx-auto pt-16 md:pt-20 w-full"
     >
       {/* Greeting */}
       <motion.h1

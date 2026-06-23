@@ -90,7 +90,7 @@ export default function Projects() {
   };
 
   return (
-    <div ref={ref} className="relative max-w-7xl mx-auto px-4">
+    <div ref={ref} className="relative max-w-7xl mx-auto px-4 w-full">
       {/* Terminal Code Snippet Overlay */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden opacity-5">
         <motion.div
@@ -127,7 +127,7 @@ export default function Projects() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, margin: "-100px" }}
-        className="grid grid-cols-1 md:grid-cols-2 gap-8 perspective-1000 max-w-5xl mx-auto"
+        className="grid grid-cols-1 md:grid-cols-2 gap-8 perspective-1000 max-w-5xl mx-auto w-full"
       >
         {projects.map((project, index) => (
           <motion.div

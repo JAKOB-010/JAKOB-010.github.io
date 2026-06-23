@@ -32,7 +32,7 @@ export default function Home() {
   const backgroundY = useTransform(scrollY, [0, 1000], [0, -50]);
 
   return (
-    <main ref={containerRef} className="relative min-h-screen overflow-x-hidden">
+    <main ref={containerRef} className="relative min-h-[100dvh] md:min-h-screen overflow-x-hidden w-full">
       {/* Massive Blurred JKB Wolf Background - Static, no mouse tracking */}
       <motion.div
         style={{
@@ -50,22 +50,22 @@ export default function Home() {
       </motion.div>
 
       {/* Hero Section */}
-      <section id="about" className="min-h-screen flex items-center justify-center relative px-4 md:px-6">
+      <section id="about" className="min-h-[100dvh] md:min-h-screen flex items-center justify-center relative px-4 md:px-6 w-full">
         <Hero />
       </section>
 
       {/* Education Section */}
-      <section id="education" className="min-h-[40vh] md:min-h-[50vh] relative py-12 md:py-20 flex items-center justify-center px-4 md:px-6">
+      <section id="education" className="min-h-[40vh] md:min-h-[50vh] relative py-12 md:py-20 flex items-center justify-center px-4 md:px-6 w-full">
         <Education />
       </section>
 
       {/* Skills Section */}
-      <section id="skills" className="min-h-screen relative py-12 md:py-20 px-4 md:px-6">
+      <section id="skills" className="min-h-[100dvh] md:min-h-screen relative py-12 md:py-20 px-4 md:px-6 w-full">
         <Skills />
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="min-h-screen relative py-12 md:py-20 px-4 md:px-6">
+      <section id="projects" className="min-h-[100dvh] md:min-h-screen relative py-12 md:py-20 px-4 md:px-6 w-full">
         <Projects />
       </section>
 

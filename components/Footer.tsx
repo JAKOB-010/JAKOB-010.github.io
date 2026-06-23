@@ -26,9 +26,9 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="py-12 md:py-16 px-4">
+    <footer className="py-12 md:py-16 px-4 w-full">
       <div className="max-w-7xl mx-auto">
-        <div className="flex justify-center items-center gap-6 md:gap-12">
+        <div className="flex justify-center items-center gap-6 md:gap-12 flex-wrap">
           {socialLinks.map((link) => (
             <motion.a
               key={link.name}
