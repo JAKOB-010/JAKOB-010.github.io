@@ -42,7 +42,7 @@ export default function Home() {
         className="fixed inset-0 pointer-events-none opacity-15"
       >
         <div
-          className="absolute inset-0 bg-cover bg-center blur-3xl scale-300"
+          className="absolute inset-0 bg-cover bg-center blur-3xl scale-200 md:scale-300"
           style={{
             backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3Cdefs%3E%3CradialGradient id='glow' cx='50%25' cy='50%25' r='50%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='0.4'/%3E%3Cstop offset='100%25' stop-color='%23ffffff' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d='M300 80 L420 180 L390 300 L480 420 L360 390 L300 510 L240 390 L120 420 L210 300 L180 180 Z' fill='url(%23glow)' stroke='%23ffffff' stroke-width='2' opacity='0.5'/%3E%3Ctext x='300' y='560' text-anchor='middle' font-size='72' fill='%23ffffff' font-family='monospace' opacity='0.6'%3EJKB%3C/text%3E%3Cline x1='120' y1='120' x2='120' y2='480' stroke='%23ffffff' stroke-width='6' opacity='0.3'/%3E%3Cline x1='480' y1='120' x2='480' y2='480' stroke='%23ffffff' stroke-width='6' opacity='0.3'/%3E%3C/svg%3E")`,
           }}
@@ -50,22 +50,22 @@ export default function Home() {
       </motion.div>
 
       {/* Hero Section */}
-      <section id="about" className="min-h-screen flex items-center justify-center relative">
+      <section id="about" className="min-h-screen flex items-center justify-center relative px-4 md:px-6">
         <Hero />
       </section>
 
       {/* Education Section */}
-      <section id="education" className="min-h-[50vh] relative py-20 flex items-center justify-center">
+      <section id="education" className="min-h-[40vh] md:min-h-[50vh] relative py-12 md:py-20 flex items-center justify-center px-4 md:px-6">
         <Education />
       </section>
 
       {/* Skills Section */}
-      <section id="skills" className="min-h-screen relative py-20">
+      <section id="skills" className="min-h-screen relative py-12 md:py-20 px-4 md:px-6">
         <Skills />
       </section>
 
       {/* Projects Section */}
-      <section id="projects" className="min-h-screen relative py-20">
+      <section id="projects" className="min-h-screen relative py-12 md:py-20 px-4 md:px-6">
         <Projects />
       </section>
 
